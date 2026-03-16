@@ -1,6 +1,6 @@
 # Breast Cancer Prediction System
 
-This project develops a machine learning classification model to predict whether a tumor is **malignant** or **benign** using clinical diagnostic features from the Breast Cancer Wisconsin dataset. The goal is to show how machine learning can assist early breast cancer detection and support faster, more informed medical decision-making. [web:15][web:19]
+This project develops a machine learning classification model to predict whether a tumor is **malignant** or **benign** using clinical diagnostic features from the Breast Cancer Wisconsin dataset. The goal is to show how machine learning can assist early breast cancer detection and support faster, more informed medical decision-making.
 
 The workflow includes data preprocessing, feature scaling, model training, and evaluation using Python and standard machine learning libraries.
 
@@ -38,7 +38,7 @@ The project uses the **Breast Cancer Wisconsin (Diagnostic)** dataset, which con
 - Smoothness  
 - Concavity  
 
-These features are used to classify tumors as **malignant** or **benign**. [web:15][web:19]
+These features are used to classify tumors as **malignant** or **benign**. 
 
 > Note: This dataset is used for educational and demonstration purposes only.
 
@@ -46,7 +46,7 @@ These features are used to classify tumors as **malignant** or **benign**. [web:
 
 ## Project Goal
 
-The objective of this project is to demonstrate how machine learning models can analyze medical datasets to support disease prediction and healthcare decision-making, highlighting the role of data-driven tools in assisting clinicians rather than replacing them. [web:17][web:20]
+The objective of this project is to demonstrate how machine learning models can analyze medical datasets to support disease prediction and healthcare decision-making, highlighting the role of data-driven tools in assisting clinicians rather than replacing them.
 
 ## Author
 
